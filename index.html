@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pageturner — 매주 한 권의 책</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans">
+
+  <!-- Nav -->
+  <nav class="max-w-4xl mx-auto px-6 py-6 flex justify-between items-center">
+    <span class="text-xl font-bold tracking-tight">Pageturner</span>
+    <a href="#subscribe" class="text-sm text-stone-500 hover:text-stone-800 transition">구독하기 →</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="max-w-4xl mx-auto px-6 pt-20 pb-24 text-center">
+    <p class="text-sm uppercase tracking-widest text-amber-600 mb-4">매주 일요일 아침</p>
+    <h1 class="text-5xl font-bold leading-tight mb-6">
+      당신의 삶을 바꿀<br />한 권의 책
+    </h1>
+    <p class="text-lg text-stone-500 max-w-xl mx-auto mb-10">
+      복잡한 세상에서 읽을 책을 고르느라 시간을 낭비하지 마세요.<br />
+      Pageturner가 매주 엄선한 책 한 권을 소개해드립니다.
+    </p>
+    <a href="#subscribe" class="inline-block bg-amber-500 hover:bg-amber-600 text-white font-semibold px-8 py-3 rounded-full transition">
+      무료로 구독하기
+    </a>
+    <p class="mt-4 text-xs text-stone-400">스팸 없음 · 언제든 구독 취소 가능</p>
+  </section>
+
+  <!-- Features -->
+  <section class="bg-white border-t border-stone-100">
+    <div class="max-w-4xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+      <div>
+        <div class="text-3xl mb-3">📖</div>
+        <h3 class="font-semibold mb-2">큐레이션</h3>
+        <p class="text-sm text-stone-500">bestseller 말고, 진짜 좋은 책을 추천합니다.</p>
+      </div>
+      <div>
+        <div class="text-3xl mb-3">✍️</div>
+        <h3 class="font-semibold mb-2">깊이 있는 요약</h3>
+        <p class="text-sm text-stone-500">핵심 인사이트를 5분 안에 읽을 수 있게 정리합니다.</p>
+      </div>
+      <div>
+        <div class="text-3xl mb-3">🎯</div>
+        <h3 class="font-semibold mb-2">실용적인 적용</h3>
+        <p class="text-sm text-stone-500">읽고 끝이 아닌, 오늘 바로 써먹을 수 있는 인사이트.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent picks -->
+  <section class="max-w-4xl mx-auto px-6 py-20">
+    <h2 class="text-2xl font-bold mb-10 text-center">최근 추천 도서</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition">
+        <div class="w-10 h-10 bg-amber-100 rounded-xl flex items-center justify-center text-xl mb-4">📘</div>
+        <p class="text-xs text-stone-400 mb-1">2026년 4월 3주</p>
+        <h4 class="font-semibold mb-2">생각에 관한 생각</h4>
+        <p class="text-sm text-stone-500">다니엘 카너먼이 밝히는 우리 뇌의 두 가지 사고 시스템.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition">
+        <div class="w-10 h-10 bg-rose-100 rounded-xl flex items-center justify-center text-xl mb-4">📗</div>
+        <p class="text-xs text-stone-400 mb-1">2026년 4월 2주</p>
+        <h4 class="font-semibold mb-2">아주 작은 습관의 힘</h4>
+        <p class="text-sm text-stone-500">1%의 변화가 어떻게 삶 전체를 바꾸는지에 대한 이야기.</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition">
+        <div class="w-10 h-10 bg-emerald-100 rounded-xl flex items-center justify-center text-xl mb-4">📕</div>
+        <p class="text-xs text-stone-400 mb-1">2026년 4월 1주</p>
+        <h4 class="font-semibold mb-2">린 스타트업</h4>
+        <p class="text-sm text-stone-500">빠르게 실험하고 배우는 스타트업의 기본 원칙.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe" class="bg-amber-50 border-t border-amber-100">
+    <div class="max-w-xl mx-auto px-6 py-20 text-center">
+      <h2 class="text-3xl font-bold mb-4">지금 바로 구독하세요</h2>
+      <p class="text-stone-500 mb-8">매주 일요일 아침, 받은 편지함에서 만나요.</p>
+      <form class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+        <input
+          type="email"
+          placeholder="이메일 주소를 입력하세요"
+          class="flex-1 px-4 py-3 rounded-full border border-stone-200 focus:outline-none focus:ring-2 focus:ring-amber-400 text-sm"
+        />
+        <button type="submit" class="bg-amber-500 hover:bg-amber-600 text-white font-semibold px-6 py-3 rounded-full transition text-sm">
+          구독하기
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="max-w-4xl mx-auto px-6 py-8 text-center text-xs text-stone-400">
+    © 2026 Pageturner. 좋은 책을 사랑하는 사람들을 위해 만들었습니다.
+  </footer>
+
+</body>
+</html>
